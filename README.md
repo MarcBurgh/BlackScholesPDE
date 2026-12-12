@@ -1,19 +1,19 @@
-# Résolution numérique de l'équation de Black–Scholes 📈
+# Numerical Resolution of the Black–Scholes Equation 
 
-Ce projet, réalisé dans le cadre du cours d'EDP à **CentraleSupélec**, propose une étude comparative des méthodes numériques pour la valorisation d'options financières (Européennes et Barrières).
+Created as part of the PDE course at **CentraleSupélec**, this project provides a comparative study of numerical methods for pricing financial options (European and Barrier options).
 
-## Fonctionnalités
-- **Méthodes de Différences Finies** : Implémentations explicites et implicites pour résoudre l'EDP de Black-Scholes.
-- **Options supportées** : 
-    - Options européennes (Call & Put).
-    - Options barrières (Down-and-Out Call).
-- **Modèles de référence** : Comparaison des résultats avec :
-    - La formule fermée de Black-Scholes.
-    - La méthode des arbres binomiaux.
-    - Les simulations de Monte-Carlo.
-- **Visualisation** : Graphiques 3D du prix de l'option en fonction du temps et du prix du sous-jacent.
+## Features
+- **Finite Difference Methods**: Explicit and implicit implementations to solve the Black-Scholes PDE.
+- **Supported Options**: 
+  - European options (Call & Put).
+  - Barrier options (Down-and-Out Call).
+- **Benchmark Models**: Comparison of results against:
+  - The closed-form Black-Scholes formula.
+  - The binomial tree method.
+  - Monte Carlo simulations.
+- **Visualization**: 3D plots of option price as a function of time and underlying asset price.
 
 ## Installation
-Clonez le dépôt et installez les dépendances :
+Clone the repository and install the dependencies:
 ```bash
 pip install -r requirements.txt
